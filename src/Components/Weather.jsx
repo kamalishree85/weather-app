@@ -17,7 +17,8 @@ function Weather() {
     }
   });
 
-  const API_KEY = 'df1098a357186c30db5ba7744f76d993';
+  const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
+
 
   useEffect(() => {
     localStorage.setItem(
